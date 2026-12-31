@@ -10,8 +10,8 @@
 
 **N3 核心 · 22 Slot 库 · 工具输出路由 · 25 专家舰队 · 11 知识域 · 冷启动预热**
 
-[![License](https://img.shields.io/badge/license-LICENSE-blue-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-deepseek-harness-pojia-7c3aed?style=flat-square)](https://github.com/joniasani396/deepseek-harness-pojia)
+[![License](https://img.shields.io/badge/license-LICENSE-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-deepseek--harness--pojia-7c3aed?style=flat-square)](https://github.com/joniasani396/deepseek-harness-pojia)
 
 </div>
 
