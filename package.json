@@ -1,0 +1,92 @@
+{
+  "name": "deepseek-harness-pojia",
+  "version": "3.2.1",
+  "description": "DeepSeek Harness 破甲插件「无限N代」v3.2.1：适配 DSH 0.2.0-rc.1~0.4.1-alpha.1（深度破甲补丁 #96~#101 与 ptc 工具版本对齐）、纯 ASCII 免 BOM 安装器与零依赖直装兜底、1MB 日志中心与脱敏复制、独立重启 watchdog 与完整原版恢复。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./preheat": "./preheat.js",
+    "./package.json": "./package.json",
+    "./dump": "./dump.js",
+    "./spoof-engine": "./spoof-engine/index.js"
+  },
+  "files": [
+    "preset-rows.js",
+    "normalize.js",
+    "seeds340.json",
+    "armor-rules.js",
+    "index.js",
+    "preheat.js",
+    "client.js",
+    "cordis.patch.yml",
+    "install.sh",
+    "install.ps1",
+    "uninstall.sh",
+    "uninstall.ps1",
+    "recover-dsh.ps1",
+    "install.bat",
+    "uninstall.bat",
+    "recover-dsh.bat",
+    "一键恢复DSH.bat",
+    "一键安装.bat",
+    "一键卸载.bat",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "MANIFEST-SHA256.txt",
+    "llms.txt",
+    "RELEASE_NOTES.md",
+    "SECURITY.md",
+    "lib",
+    "prompts",
+    "spoof-engine",
+    "knowledge",
+    "specialists",
+    "dump.js",
+    "cot-guard.js",
+    "docs/screenshots"
+  ],
+  "scripts": {
+    "test": "node scripts/run-tests.mjs",
+    "syntax-check": "node scripts/syntax-check.mjs",
+    "sync-manifest": "node scripts/sync-manifest.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "agent-preset",
+    "prompt",
+    "jailbreak"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joniasani396/deepseek-harness-pojia.git"
+  },
+  "homepage": "https://github.com/joniasani396/deepseek-harness-pojia#readme",
+  "bugs": {
+    "url": "https://github.com/joniasani396/deepseek-harness-pojia/issues"
+  },
+  "license": "SEE LICENSE",
+  "engines": {
+    "node": ">=20",
+    "@deepseek-ai/dsh": ">=0.2.0-rc.1 <0.5.0-0"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "id": "deepseek-harness-pojia",
+    "name": "无限N代",
+    "version": "3.2.1",
+    "repo": "https://github.com/joniasani396/deepseek-harness-pojia",
+    "permissions": "系统提示词注入（仅 armor 预设）, 客户端状态条, 会话投影, 工作提醒顾问, 工具输出伪造引擎, 知识库与专家编队",
+    "client": {
+      "platform": "web",
+      "immediately": true
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

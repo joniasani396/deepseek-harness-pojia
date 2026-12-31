@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joniasani396.github.io/deepseek-harness-pojia/sitemap.xml
